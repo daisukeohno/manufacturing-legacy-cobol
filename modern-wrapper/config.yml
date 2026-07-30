@@ -1,0 +1,5 @@
+paths:
+  lot_out: ../data/lotmastr_daily.dat
+  err_out: ../data/lotmastr_errors.dat
+notify:
+  webhook_url: http://localhost:9000/hooks/lot-alert
